@@ -11,8 +11,6 @@
   <br>
 
   <sub>Dedicando-me todos os dias para chegar no nível desse gatinho.</sub>
-  <img src="https://media1.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif?cid=6c09b952wk2a03vmdltp3m44641g559i6b7zgqdtjkjlne58&ep=v1_gifs_search&rid=giphy.gif&ct=g" alt="Gif de um gato mexendo no computador">
-
   <br><br>
 
   <a href="https://www.linkedin.com/in/alves-daniel-nascimento/">
