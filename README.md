@@ -41,6 +41,7 @@ Information Security
 ```
 
 <br>
+
 ## GitHub Activity
 
 <div align="center">
