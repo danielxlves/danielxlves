@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:54278F,100:00D9FF&height=210&section=header&text=Daniel%20Alves&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=Infrastructure%20%2F%20DevOps%20%2F%20Security&descSize=16&descAlignY=56" alt="Daniel Alves"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:54278F,100:00D9FF&height=210&section=header&text=Daniel%20Alves&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=Infrastructure%20%2F%20DevOps%20%2F%20Security&descSize=16&descAlignY=56" alt="Daniel Alves do Nascimento"/>
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1500&color=00D9FF&center=true&vCenter=true&width=600&lines=Linux+%2F+Cloud+%2F+Kubernetes;Infrastructure+as+Code;Observability+%26+Security" alt="Areas de atuação"/>
 
@@ -54,12 +54,6 @@ Information Security
   <img width="97%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=danielxlves&theme=tokyonight" alt="Contribution History"/>
 
   <br>
-
-  <img width="97%" src="https://github-readme-activity-graph.vercel.app/graph?username=danielxlves&bg_color=1a1b26&color=7dcfff&line=bb9af7&point=ffffff&area=true&area_color=bb9af7&hide_border=true&hide_title=true" alt="Activity Graph"/>
-
-  <br>
-
-  <img width="75%" src="https://streak-stats.demolab.com/?user=danielxlves&theme=tokyonight&hide_border=true&background=1A1B26&ring=BB9AF7&fire=7DCFFF&currStreakLabel=7DCFFF" alt="Contribution Streak"/>
 
 </div>
 
